@@ -1,4 +1,4 @@
-# HIIT Zone
+# Zone Theory
 
 An independent Garmin Connect IQ workout tracker
 designed for Orangetheory (OTF) and HIIT workouts.
@@ -22,10 +22,10 @@ designed for Orangetheory (OTF) and HIIT workouts.
 
 ## Support
 
-Contact: hiitzone.dev@gmail.com
+Contact: zonetheory.dev@gmail.com
 
 ## Disclaimer
 
-HIIT Zone is an independent application and is not
+Zone Theory is an independent application and is not
 affiliated with or endorsed by Orangetheory Fitness
 or Garmin.
