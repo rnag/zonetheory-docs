@@ -1,6 +1,6 @@
 # Zone Theory Privacy Notice
 
-> Last updated December 23, 2026
+_Last updated: December 23, 2026_
 
 Zone Theory is an independent workout recording application for Garmin devices, currently supporting the Forerunner 970. It is not affiliated with or endorsed by Orangetheory Fitness, Garmin or Strava.
 
@@ -8,26 +8,26 @@ For support, privacy questions or requests concerning your information, contact 
 
 ## Information used by the app
 
-- **Heart rate and profile settings:** Zone Theory may access current heart rate, recent timestamped heart-rate history and configured heart-rate zones before and during workouts. These are used for live displays and estimated splat points. Pre-recording readings do not earn splat points. The app may also check watch quiet-mode settings.
+- **Heart rate and profile settings:** Zone Theory may access current heart rate, recent timestamped heart-rate history and configured heart-rate zones for live displays and estimated splat points. The app may also check watch quiet-mode settings.
 - **Workout information:** Garmin may record activity type, time, heart rate, distance, speed, cadence, calories and other native activity measurements. Zone Theory may add class and segment identifiers, station transitions, annotations, timestamps, pressure, temperature and altitude.
-- **Motion sensors:** Raw accelerometer, gyroscope and magnetometer logging is enabled by default where supported. You can disable Motion sensors in the app's Options before recording without disabling normal activity recording.
-- **Settings and recovery:** Preferences, recording checkpoints, pending annotations and bounded troubleshooting logs may persist locally. These can include timestamps, identifiers, recording states, distance, duration, sensor status and error details.
+- **Motion sensors:** Raw accelerometer, gyroscope and magnetometer logging is enabled by default where supported. You can disable Motion sensors in Options without disabling normal activity recording.
+- **Settings and recovery:** Preferences, recording checkpoints, pending annotations and troubleshooting logs may persist locally. These may include timestamps, identifiers, recording states, distance, duration, sensor status and error details.
 
 ## Workout recording and storage
 
 Garmin stores saved activities as FIT files on your watch. A single class may produce multiple activity files to preserve separate running and cardio statistics.
 
-Automatic recording start is configurable. Quick Test uses real recording sessions and may create saved activities. Discarding a session requests removal of that recording, but troubleshooting information may remain.
+Quick Test uses real recording sessions and may create saved activities. Discarding a session requests removal of that recording, but troubleshooting information may remain.
 
 Zone Theory does not directly request GPS positioning, collect account credentials or automatically upload complete workout files to the developer.
 
 Garmin may synchronize activities through Garmin Connect and share them with connected services such as Strava according to your settings. These services maintain their own privacy policies and data controls.
 
-Normal workout recording does not require internet connectivity or a Zone Theory account.
+Workout recording does not require internet connectivity or a Zone Theory account.
 
 ## Optional diagnostic reporting
 
-Zone Theory uses Garmin's Communications permission to provide optional wireless diagnostic reporting for troubleshooting, recording reliability and software improvements.
+Zone Theory uses Garmin's Communications permission to provide optional wireless diagnostics for troubleshooting, recording reliability and software improvements.
 
 Diagnostic reports may include:
 
@@ -40,9 +40,11 @@ These reports may reveal workout timing, structure and exercise habits. They do 
 
 Reports are transmitted over HTTPS to Zone Theory's backend hosted by Supabase and may be accessed by the developer for troubleshooting and reliability improvements.
 
-Enrollment occurs automatically after your consent, without requiring an account or personal information. Random installation identifiers and authentication credentials are stored locally. Reporting credentials expire after 90 days and may be renewed.
+Enrollment occurs automatically after your consent, without requiring a user account, name, email address or Garmin account credentials. Random installation identifiers and authentication credentials are stored locally. Reporting credentials expire after 90 days and may be renewed.
 
-Automatic reporting is disabled by default. You may manually submit reports or enable automatic reporting through Diagnostics. Selecting Stop sharing withdraws reporting consent and cancels pending transmission intent. Local troubleshooting information may remain.
+Automatic reporting is disabled by default. You may manually submit reports or enable automatic reporting through Diagnostics.
+
+Selecting Stop sharing withdraws reporting consent and prevents new diagnostic submissions unless you consent again. Requests already in transit may still complete. Local troubleshooting information and previously uploaded reports may remain unless separately deleted.
 
 Diagnostic reporting is not required to record or save workouts.
 
@@ -50,15 +52,17 @@ Zone Theory does not use diagnostic information for advertising or sell your per
 
 ## Retention and your choices
 
-Saved workouts remain subject to Garmin's storage management and your deletion choices. Manage copies on your watch, Garmin Connect and connected services separately.
+Saved workouts remain subject to Garmin's storage management and your deletion choices. Copies on your watch, Garmin Connect and connected services must be managed separately.
 
 Local diagnostic reporting retains up to 64 queued events. Older unprotected events may be replaced, and new events may be dropped when capacity is exhausted. Resetting preferences does not necessarily delete saved workouts or diagnostic information.
 
-Server diagnostic events are subject to scheduled deletion, with a default retention period of 30 days after receipt.
+The default server retention period for diagnostic events is 30 days after receipt.
 
 You may clear local diagnostic logs or request deletion of uploaded reports through Diagnostics. These are separate operations.
 
-Remote deletion removes associated diagnostic events from the active database and revokes the installation's reporting identity. Minimal installation identifiers, credential digests and operational metadata may be retained indefinitely to prevent unauthorized re-enrollment or reuse of revoked credentials. Installation metadata is not automatically deleted when reporting credentials expire.
+Upon successful remote deletion, associated diagnostic events are removed from the active database and the installation's reporting identity is revoked. Minimal installation identifiers, credential digests and operational metadata may be retained indefinitely to prevent unauthorized re-enrollment or reuse of revoked credentials. Installation metadata is not automatically deleted when reporting credentials expire.
+
+Remote deletion requires a connection to the reporting service. If deletion cannot be confirmed, reporting may remain suspended until its status is resolved. Resuming reporting after deletion or recovery may require renewed consent and a new installation identity.
 
 Infrastructure providers may process network metadata, including IP addresses, and maintain operational logs and backups under their own retention practices. Deleted information may remain in backups until those backups expire.
 
