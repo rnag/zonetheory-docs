@@ -1,26 +1,77 @@
-# Zone Theory privacy notice
+# Zone Theory Privacy Notice
 
-Last updated December 20, 2026
+> Last updated December 23, 2026
 
-Zone Theory is an independent Forerunner 970 app. It is not officially affiliated with Orangetheory Fitness or Garmin. Contact the Zone Theory developer at [zonetheory.dev@gmail.com](mailto:zonetheory.dev@gmail.com) for support, privacy questions or requests about your information.
+Zone Theory is an independent workout recording application for Garmin devices, currently supporting the Forerunner 970. It is not affiliated with or endorsed by Orangetheory Fitness, Garmin or Strava.
 
-## What the app uses
+For support, privacy questions or requests concerning your information, contact [zonetheory.dev@gmail.com](mailto:zonetheory.dev@gmail.com).
 
-- **Before recording**, opening the app can request heart rate and read recent timestamped heart-rate history to populate the station display. A muted reading can be historical or unverified. The last reading may stay in memory for the rest of the launch. The app reads configured heart-rate zone limits for the zone display and splat calculation. It checks watch quiet-mode settings for a reminder.
-- **During recording**, Garmin can record time, sport, heart rate, distance, speed, cadence, calories and other native activity data. Zone Theory uses available readings for live metrics and estimates splat points in memory. Setup readings do not earn points. The app can add class and segment identifiers, station and transition markers, annotations, timestamps, pressure, temperature and altitude to the activity.
-- **Raw motion logging is on by default.** Where available, the app asks Garmin to record accelerometer, gyroscope and magnetometer samples. Hold UP on Class and turn off Motion sensors in Options before starting to skip these streams. This setting leaves normal activity recording, heart rate and environmental fields available.
-- **Settings and troubleshooting** include preferences, remembered selections, pending markers, recovery checkpoints and a rolling local journal of up to 24 events and six save results. These can include timing, identifiers, recording state, distance, duration and error details. Device logs, when enabled, can also contain diagnostic information such as sensor status and callback counts.
+## Information used by the app
 
-## Recording, storage and sharing
+- **Heart rate and profile settings:** Zone Theory may access current heart rate, recent timestamped heart-rate history and configured heart-rate zones before and during workouts. These are used for live displays and estimated splat points. Pre-recording readings do not earn splat points. The app may also check watch quiet-mode settings.
+- **Workout information:** Garmin may record activity type, time, heart rate, distance, speed, cadence, calories and other native activity measurements. Zone Theory may add class and segment identifiers, station transitions, annotations, timestamps, pressure, temperature and altitude.
+- **Motion sensors:** Raw accelerometer, gyroscope and magnetometer logging is enabled by default where supported. You can disable Motion sensors in the app's Options before recording without disabling normal activity recording.
+- **Settings and recovery:** Preferences, recording checkpoints, pending annotations and bounded troubleshooting logs may persist locally. These can include timestamps, identifiers, recording states, distance, duration, sensor status and error details.
 
-Setup can advance into recording automatically. Hold UP on Class to pause and open Options. Turn off Auto start to require START on Ready. A preferences reset restores the automatic start and motion logging defaults.
+## Workout recording and storage
 
-Garmin writes saved activities as local FIT files on the watch. One class may create multiple files. Quick Test uses real sessions. The save FIT mode can create synced activities. The discard mode requests disposal of each session, but local troubleshooting records can remain and recovery may allow an explicit save.
+Garmin stores saved activities as FIT files on your watch. A single class may produce multiple activity files to preserve separate running and cardio statistics.
 
-Zone Theory has no custom backend, advertising service or analytics upload. The watch app does not send your workouts to the developer, request GPS positioning or collect account credentials. Garmin may sync activities through Garmin Connect. If you have connected another service such as Strava, Garmin may share activity data under your settings. These services manage their own copies and privacy controls. Treat original FIT files and logs as sensitive when sharing them.
+Automatic recording start is configurable. Quick Test uses real recording sessions and may create saved activities. Discarding a session requests removal of that recording, but troubleshooting information may remain.
+
+Zone Theory does not directly request GPS positioning, collect account credentials or automatically upload complete workout files to the developer.
+
+Garmin may synchronize activities through Garmin Connect and share them with connected services such as Strava according to your settings. These services maintain their own privacy policies and data controls.
+
+Normal workout recording does not require internet connectivity or a Zone Theory account.
+
+## Optional diagnostic reporting
+
+Zone Theory uses Garmin's Communications permission to provide optional wireless diagnostic reporting for troubleshooting, recording reliability and software improvements.
+
+Diagnostic reports may include:
+
+- Application version, build identifier, device model, firmware and Connect IQ API version.
+- Randomly generated pseudonymous installation and diagnostic event identifiers.
+- Workout timestamps, segment identifiers, station transitions and recording states.
+- Application screen, lifecycle, operation and outcome codes.
+
+These reports may reveal workout timing, structure and exercise habits. They do not contain raw heart-rate measurements, heart-rate zone thresholds, raw motion samples, GPS coordinates, distance, pace, complete FIT files, freeform error messages, names, email addresses or Garmin account identifiers.
+
+Reports are transmitted over HTTPS to Zone Theory's backend hosted by Supabase and may be accessed by the developer for troubleshooting and reliability improvements.
+
+Enrollment occurs automatically after your consent, without requiring an account or personal information. Random installation identifiers and authentication credentials are stored locally. Reporting credentials expire after 90 days and may be renewed.
+
+Automatic reporting is disabled by default. You may manually submit reports or enable automatic reporting through Diagnostics. Selecting Stop sharing withdraws reporting consent and cancels pending transmission intent. Local troubleshooting information may remain.
+
+Diagnostic reporting is not required to record or save workouts.
+
+Zone Theory does not use diagnostic information for advertising or sell your personal information.
 
 ## Retention and your choices
 
-Saved activities remain subject to watch storage management and your deletion choices. Manage copies on the watch, in Garmin Connect and in linked services separately. Resetting preferences does not delete workouts or diagnostics. App settings and recovery data can persist between launches. Rolling logs replace older entries. Manage app data and any exported files on the devices where they are stored.
+Saved workouts remain subject to Garmin's storage management and your deletion choices. Manage copies on your watch, Garmin Connect and connected services separately.
 
-If you email support, the developer receives your email address, message and any attachments you choose to send through email. Send only the minimum needed. Omit identifying details and avoid sending FIT files or logs unless needed for troubleshooting. Support correspondence is used to respond to requests. Contact us to request access, correction or deletion of information you sent us. The developer cannot access or erase your watch or cloud activities remotely.
+Local diagnostic reporting retains up to 64 queued events. Older unprotected events may be replaced, and new events may be dropped when capacity is exhausted. Resetting preferences does not necessarily delete saved workouts or diagnostic information.
+
+Server diagnostic events are subject to scheduled deletion, with a default retention period of 30 days after receipt.
+
+You may clear local diagnostic logs or request deletion of uploaded reports through Diagnostics. These are separate operations.
+
+Remote deletion removes associated diagnostic events from the active database and revokes the installation's reporting identity. Minimal installation identifiers, credential digests and operational metadata may be retained indefinitely to prevent unauthorized re-enrollment or reuse of revoked credentials. Installation metadata is not automatically deleted when reporting credentials expire.
+
+Infrastructure providers may process network metadata, including IP addresses, and maintain operational logs and backups under their own retention practices. Deleted information may remain in backups until those backups expire.
+
+You may contact the developer to request access to, correction of or deletion of diagnostic information associated with your installation. Your installation's deletion reference may be needed to identify the relevant reports.
+
+The developer cannot remotely access or erase your saved watch activities or activities stored by Garmin or Strava.
+
+## Support correspondence
+
+If you contact support, the developer receives your email address, message and any attachments you voluntarily provide. This information is used to respond to your request and investigate reported issues.
+
+Original FIT files and diagnostic logs may contain sensitive information. Share only what is necessary for troubleshooting.
+
+## Changes to this notice
+
+This notice may be updated as Zone Theory's features and data practices change. The latest version will be available at [zonetheory.app](https://zonetheory.app).
