@@ -1,6 +1,6 @@
 # Zone Theory Privacy Notice
 
-_Last updated: December 23, 2026_
+_Last updated: December 25, 2026_
 
 Zone Theory is an independent workout recording application for Garmin devices, currently supporting the Forerunner 970. It is not affiliated with or endorsed by Orangetheory Fitness, Garmin or Strava.
 
@@ -11,7 +11,7 @@ For support, privacy questions or requests concerning your information, contact 
 - **Heart rate and profile settings:** Zone Theory may access current heart rate, recent timestamped heart-rate history and configured heart-rate zones for live displays and estimated splat points. The app may also check watch quiet-mode settings.
 - **Workout information:** Garmin may record activity type, time, heart rate, distance, speed, cadence, calories and other native activity measurements. Zone Theory may add class and segment identifiers, station transitions, annotations, timestamps, pressure, temperature and altitude.
 - **Motion sensors:** Raw accelerometer, gyroscope and magnetometer logging is enabled by default where supported. You can disable Motion sensors in Options without disabling normal activity recording.
-- **Settings and recovery:** Preferences, recording checkpoints, pending annotations and troubleshooting logs may persist locally. These may include timestamps, identifiers, recording states, distance, duration, sensor status and error details.
+- **Settings, class history and recovery:** Preferences, recent class summaries, recording checkpoints, pending annotations and troubleshooting logs may persist locally. These may include timestamps, identifiers, recording states, distance, duration, pace, calories, estimated splat points, time spent in heart-rate zones, sensor status and error details.
 
 ## Workout recording and storage
 
